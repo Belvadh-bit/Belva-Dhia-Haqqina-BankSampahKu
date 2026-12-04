@@ -57,6 +57,7 @@ Struktur Proyek
 ├── database/       (bank_sampah_db.sql)
 ├── screenshots/
 └── .vscode/
+|__ .gitignore
 
 Arsitektur aplikasi berlapis: view → service → dao → db, dengan model sebagai representasi data.
 
@@ -92,11 +93,6 @@ Penyempurnaan tampilan aplikasi
 Fitur pencadangan data
 Tim Pengembang
 
-Kelompok 7, Program Studi Sistem Informasi, Universitas Singaperbangsa Karawang.
-
-Belva Dhia Haqqina: github.com/Belvadh-bit
-Ramzi Arashyi Andana Kanz
-
-Dosen pengampu: Taufik Ridwan, M.T.
+Belva Dhia Haqqina, Program Studi Sistem Informasi, Universitas Singaperbangsa Karawang.
 
 Data pada database adalah data contoh untuk keperluan simulasi.
